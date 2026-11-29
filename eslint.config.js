@@ -1,11 +1,10 @@
 import js from '@eslint/js';
 import globals from 'globals';
 import ts from 'typescript-eslint';
+import { defineConfig, globalIgnores } from 'eslint/config';
 
-export default ts.config(
-  {
-    ignores: ['.pnp.*', '.yarn', 'crates/*/assets', 'dist', 'coverage', 'target']
-  },
+export default defineConfig(
+  globalIgnores(['.pnp.*', '.yarn', 'crates/*/assets', 'dist', 'coverage', 'target']),
   {
     languageOptions: { globals: globals.node },
     linterOptions: {
