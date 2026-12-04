@@ -33,7 +33,7 @@
     "@swc/core": "1.16.22",
     "@types/node": "26.6.11",
     "@types/yargs": "17.0.35",
-    "rollup": "4.69.0",
+    "rollup": "4.70.0",
     "typescript": "6.0.3"
   }
 }
